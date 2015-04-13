@@ -16,8 +16,8 @@ Potion effects are a sequence of prefix noted unary operators
 |Magma Cream|   |   | + |   |   |   |   |   |   |   |   |&- | - | - | + | + |
 |Spider Eye |   |   | + |   |   |   |   |   |   |   |   |&- | - | + | - | - |
 |Gold Melon |   |   | + |   |   |   |   |   |   |   |   |&- | - | + | - | + |
+|Gold Carrot|   |   | + |   |   |   |   |   |   |   |   |&- | - | + | + | - |
 Blaze Powder|   |   | + |   |   |   |   |   |   |   |   |&- | + | - | - | + |
-|Gold Carrot|   |   | + |   |   |   |   |   |   |   |   |&- | + | - | + | - |
 |Pufferfish |   |   | + |   |   |   |   |   |   |   |   |&- | + | + | - | + |
 
     Bits 0-3	contain the potion's effect
