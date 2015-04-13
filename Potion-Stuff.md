@@ -52,6 +52,3 @@ Vanilla Effects
 
 This leaves three unused non-zero positions, which if used, will prevent vanilla potion effects from attaching to a potion.
 
-Hackery's glitchfest potion has"" as it's requirements
-
-
