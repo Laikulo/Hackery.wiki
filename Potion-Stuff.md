@@ -20,7 +20,8 @@ Blaze Powder|   |   | + |   |   |   |   |   |   |   |   |&- | + | - | - | + |
 |Gold Carrot|   |   | + |   |   |   |   |   |   |   |   |&- | + | - | + | - |
 |Pufferfish |   |   | + |   |   |   |   |   |   |   |   |&- | + | + | - | + |
 
-    Bits 0-4	contain the potion's effect
+    Bits 0-3	contain the potion's effect
+    Bit 4       Set by netherwart, cleared by ingredients
     Bits 5-7	relate to extention or empowerment
     Bit  13		True of the potiom may be crafted into a splash potion
     Bit  14     True if the potion currently is a splash potion
