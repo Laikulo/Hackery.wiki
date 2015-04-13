@@ -47,7 +47,7 @@ Vanilla Effects
 |Instant Damage  | 1| 1| 0| 0|
 |Water Breathing | 1| 1| 0| 1|
 |Invisibility    | 1| 1| 1| 0|
-|---UNUSED---    | 1| 1| 1| 1|
+|   UNUSED       | 1| 1| 1| 1|
 
 This leaves three unused non-zero positions, which if used, will prevent vanilla potion effects from attaching to a potion.
 
