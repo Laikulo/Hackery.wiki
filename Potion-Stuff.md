@@ -11,7 +11,7 @@ Potion effects are a sequence of prefix noted unary operators
 |Redstone   |   |   |   |   |   |   |   |   | - | + | - |   |   |   |   |   |
 |Glowstone  |   |   |   |   |   |   |   |   | - | - | + |   |   |   |   |   |
 |Gunpowder  |   | + |&- |   |   |   |   |   |   |   |   |   |   |   |   |   |
-|Sugar   	|   |   | + |   |   |   |   |   |   |   |   |&- | - | - | + | - |
+|Sugar      |   |   | + |   |   |   |   |   |   |   |   |&- | - | - | + | - |
 |F Spd Eye  |   |   | + |   |   |   |   |   |   |   |   | - | + |   |   | - |
 |Magma Cream|   |   | + |   |   |   |   |   |   |   |   |&- | - | - | + | + |
 |Spider Eye |   |   | + |   |   |   |   |   |   |   |   |&- | - | + | - | - |
@@ -31,23 +31,23 @@ Blaze Powder|   |   | + |   |   |   |   |   |   |   |   |&- | + | - | - | + |
    
 Vanilla Effects
 
-|Effect          |b3|b2|b1|b0|
-|----------------|--|--|--|--|
+|Effect          | b3| b2| b1| b0|
+|----------------|---|---|---|---|
 |Regeneration    | 0| 0| 0| 1|
 |Speed           | 0| 0| 1| 0|
 |Fire Resist     | 0| 0| 1| 1|
 |Poison          | 0| 1| 0| 0|
 |Instant Health  | 0| 1| 0| 1|
 |Night Vision    | 0| 1| 1| 0|
-|   UNUSED       | 0| 1| 1| 1|
+|UNUSED          | 0| 1| 1| 1|
 |Weakness        | 1| 0| 0| 0|
 |Strength        | 1| 0| 0| 1|
 |Slow            | 1| 0| 1| 0|
-|   UNUSED       | 1| 0| 1| 1|
+|UNUSED          | 1| 0| 1| 1|
 |Instant Damage  | 1| 1| 0| 0|
 |Water Breathing | 1| 1| 0| 1|
 |Invisibility    | 1| 1| 1| 0|
-|   UNUSED       | 1| 1| 1| 1|
+|UNUSED          | 1| 1| 1| 1|
 
 This leaves three unused non-zero positions, which if used, will prevent vanilla potion effects from attaching to a potion.
 
